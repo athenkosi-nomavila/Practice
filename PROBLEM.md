@@ -1,4 +1,4 @@
-Toy Robot Simulator
+Toy Robot.RobotClass Simulator
 ===================
 
 Description
