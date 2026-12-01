@@ -46,7 +46,7 @@ public class ApiService {
         return !wasOnTable;
     }
 
-    public synchronized void 2git ad  move() {
+    public synchronized void move() {
         requireOnTable();
 
         Direction facing = robot.getFacing();
